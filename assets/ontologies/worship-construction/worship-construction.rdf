@@ -1,0 +1,376 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/arco/ontology/worship-construction/"
+     xml:base="https://w3id.org/arco/ontology/worship-construction/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:l0="https://w3id.org/italia/onto/l0/"
+     xmlns:CLV="https://w3id.org/italia/onto/CLV/"
+     xmlns:cis="http://dati.beniculturali.it/cis/"
+     xmlns:dct="http://purl.org/dc/terms/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:a-cd="https://w3id.org/arco/ontology/context-description/"
+     xmlns:a-ce="https://w3id.org/arco/ontology/cultural-event/"
+     xmlns:a-dd="https://w3id.org/arco/ontology/denotative-description/"
+     xmlns:a-ip="https://w3id.org/arco/ontology/immovable-property/"
+     xmlns:arco="https://w3id.org/arco/ontology/arco/"
+     xmlns:core="https://w3id.org/arco/ontology/core/"
+     xmlns:dcat="http://www.w3.org/ns/dcat#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:opla="http://ontologydesignpatterns.org/opla/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:a-cat="https://w3id.org/arco/ontology/catalogue/"
+     xmlns:a-con="https://w3id.org/arco/ontology/construction-description/"
+     xmlns:a-loc="https://w3id.org/arco/ontology/location/"
+     xmlns:opla1="http://www.ontologydesignpatterns.org/opla/"
+     xmlns:vcard="http://www.w3.org/2006/vcard/ns#"
+     xmlns:a-lite="https://w3id.org/arco/ontology/arco-lite/"
+     xmlns:roapit="https://w3id.org/italia/onto/RO/"
+     xmlns:tiapit="https://w3id.org/italia/onto/TI/"
+     xmlns:admsapit="https://w3id.org/italia/onto/ADMS/">
+    <owl:Ontology rdf:about="https://w3id.org/arco/ontology/worship-construction">
+        <owl:versionIRI rdf:resource="https://w3id.org/arco/archives/ontology/worship-construction/0.1"/>
+        <owl:imports rdf:resource="https://w3id.org/arco/ontology/construction-description/1.0"/>
+        <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/IRREG"/>
+        <dct:creator rdf:resource="https://w3id.org/arco/resource/agent/050ae5d29fc291b682bcf51f1250ca75"/>
+        <dct:creator rdf:resource="https://w3id.org/arco/resource/private-organization/13866741005"/>
+        <dct:description xml:lang="it">Il modulo di ArCo per la rappresentazione degli edifici di culto.</dct:description>
+        <dct:description xml:lang="en">The ArCo module for representing the worship construction.</dct:description>
+        <dct:identifier rdf:resource="https://w3id.org/arco/archives/ontology/worship-construction"/>
+        <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-07-18</dct:issued>
+        <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+        <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-07-18</dct:modified>
+        <dct:publisher rdf:resource="https://w3id.org/arco/resource/Agent/050ae5d29fc291b682bcf51f1250ca75"/>
+        <dct:rightsHolder rdf:resource="https://w3id.org/arco/resource/Agent/050ae5d29fc291b682bcf51f1250ca75"/>
+        <dct:title xml:lang="it">Ontologia degli edifici di culto - ArCo4Construction</dct:title>
+        <dct:title xml:lang="en">Worship construction ontology - ArCo4Construction</dct:title>
+        <rdfs:comment xml:lang="it">Il modulo ArCo per gli edifici di culto</rdfs:comment>
+        <rdfs:comment xml:lang="en">The ArCo module for the worship construction</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://w3id.org/arco/ontology/worship-construction/"/>
+        <rdfs:label xml:lang="it">Ontologia degli edifici di culto - ArCo4Construction</rdfs:label>
+        <rdfs:label xml:lang="en">Worship construction ontology - ArCo4Construction</rdfs:label>
+        <owl:versionInfo xml:lang="en">Version 0.1 - creation of the ontology</owl:versionInfo>
+        <owl:versionInfo xml:lang="it">Versione 0.1 - creazione dell&apos;ontologia</owl:versionInfo>
+        <dcat:contactPoint rdf:resource="https://w3id.org/arco/resource/contact-point/050ae5d29fc291b682bcf51f1250ca75"/>
+        <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/EDUC"/>
+        <admsapit:acronym>WOC</admsapit:acronym>
+        <admsapit:hasKeyClass rdf:resource="https://w3id.org/arco/ontology/worship-construction/WorshipConstruction"/>
+        <admsapit:hasKeyClass rdf:resource="https://w3id.org/arco/ontology/worship-construction/WorshipSpace"/>
+        <admsapit:hasKeyClass rdf:resource="https://w3id.org/arco/ontology/worship-construction/WorshipUseFunction"/>
+        <admsapit:officialURI rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/arco/archives/ontology/archival-resource</admsapit:officialURI>
+        <admsapit:prefix>a-woc</admsapit:prefix>
+        <admsapit:status>draft</admsapit:status>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://ontologydesignpatterns.org/opla/isNativeTo -->
+
+    <owl:AnnotationProperty rdf:about="http://ontologydesignpatterns.org/opla/isNativeTo"/>
+    
+
+
+    <!-- http://ontologydesignpatterns.org/opla/reusesPatternAsTemplate -->
+
+    <owl:AnnotationProperty rdf:about="http://ontologydesignpatterns.org/opla/reusesPatternAsTemplate"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/language -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/language"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/title"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/issued -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/catalogue/iccdNormTag -->
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/arco/ontology/catalogue/iccdNormTag"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/arco/ontology/arco-lite/hasFunctionalPurpose -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/arco/ontology/arco-lite/hasFunctionalPurpose"/>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/construction-description/hasConstructionDevelopment -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/arco/ontology/construction-description/hasConstructionDevelopment"/>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/construction-description/hasConstructionElement -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/arco/ontology/construction-description/hasConstructionElement"/>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/core/hasType -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/arco/ontology/core/hasType"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/apsidalTermination -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/arco/ontology/worship-construction/apsidalTermination">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="it">Questa proprietà indica se una costruzione termina con un&apos;abside o meno.</rdfs:comment>
+        <rdfs:comment xml:lang="en">This property indicates whether a building ends in an apse or not.</rdfs:comment>
+        <rdfs:label xml:lang="en">Apsidal termination</rdfs:label>
+        <rdfs:label xml:lang="it">Termina con abside</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/numberOfChapels -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/arco/ontology/worship-construction/numberOfChapels">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="it">Questa proprietà può essere utilizzata per indicare il numero, espresso in numeri interi, di cappelle presenti in un edificio di culto.</rdfs:comment>
+        <rdfs:comment xml:lang="en">This property can be used to indicate the number, expressed as a whole number, of chapels in a place of worship.</rdfs:comment>
+        <rdfs:label xml:lang="en">Number of chapels</rdfs:label>
+        <rdfs:label xml:lang="it">Numero di cappelle</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/transeptPresence -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/arco/ontology/worship-construction/transeptPresence">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="it">Questa proprietà può essere utilizzata per indicare la presenza o meno del transetto in un edificio di culto.</rdfs:comment>
+        <rdfs:comment xml:lang="en">This property can be used to indicates the presece of the transept or not.</rdfs:comment>
+        <rdfs:label xml:lang="it">Presenza del transetto</rdfs:label>
+        <rdfs:label xml:lang="en">Transept presence</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/arco/ontology/construction-description/Construction -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/construction-description/Construction">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/arco/ontology/arco-lite/hasFunctionalPurpose"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/arco/ontology/worship-construction/WorshipUseFunction"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/construction-description/ConstructionSpace -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/construction-description/ConstructionSpace"/>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/construction-description/ConstructionSpaceType -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/construction-description/ConstructionSpaceType"/>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/construction-description/PlanimetricDevelopment -->
+
+    <rdf:Description rdf:about="https://w3id.org/arco/ontology/construction-description/PlanimetricDevelopment">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/arco/ontology/worship-construction/apsidalTermination"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/arco/ontology/worship-construction/numberOfChapels"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/arco/ontology/worship-construction/transeptPresence"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </rdf:Description>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/context-description/UseFunction -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/context-description/UseFunction"/>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/Chapel -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/worship-construction/Chapel">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/arco/ontology/worship-construction/WorshipSpace"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/Transept -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/worship-construction/Transept">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/arco/ontology/worship-construction/WorshipSpace"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/TranseptType -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/worship-construction/TranseptType">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/arco/ontology/construction-description/ConstructionSpaceType"/>
+        <rdfs:comment xml:lang="it">Questa classe rappresenta il tipo di transetto, che può assumere diverse posizioni e forme nella disposizione dell&apos;edificio di culto (ad esempio il transetto singolo, il doppio transetto e lo pseudo-transetto).</rdfs:comment>
+        <rdfs:comment xml:lang="en">This class represents the type of transept, which can take on various positions and forms within the layout of a place of worship (for example, a single transept, a double transept and a pseudo-transept).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://w3id.org/arco/ontology/worship-construction"/>
+        <rdfs:label xml:lang="it">Tipo di transetto</rdfs:label>
+        <rdfs:label xml:lang="en">Transept type</rdfs:label>
+        <owl:versionInfo xml:lang="it">stabile</owl:versionInfo>
+        <owl:versionInfo xml:lang="en">stable</owl:versionInfo>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/WorshipConstruction -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/worship-construction/WorshipConstruction">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/arco/ontology/construction-description/Construction"/>
+        <rdfs:comment xml:lang="it">Questa classe rappresenta qualsiasi opera o manufatto realizzata per scopi religiosi, che può essere stabilmente fissata al suolo o che contribuisce a definire un&apos;opera/manufatto più complessa, realizzata mediante un processo che coinvolge l&apos;edificazione di un insieme di strutture collegate sulla base di un progetto o livello di pianificazione.</rdfs:comment>
+        <rdfs:comment xml:lang="en">This class represents any structure or artefact created for religious purposes, which may be permanently fixed to the ground or which forms part of a more complex structure or artefact, created through a process involving the construction of a set of interconnected structures based on a design or planning scheme.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://w3id.org/arco/ontology/worship-construction"/>
+        <rdfs:label xml:lang="it">Edificio di culto</rdfs:label>
+        <rdfs:label xml:lang="en">Worship contruction</rdfs:label>
+        <owl:versionInfo xml:lang="it">stabile</owl:versionInfo>
+        <owl:versionInfo xml:lang="en">stable</owl:versionInfo>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/WorshipSpace -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/worship-construction/WorshipSpace">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/arco/ontology/construction-description/ConstructionSpace"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/arco/ontology/core/hasType"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/arco/ontology/worship-construction/TranseptType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="it">Questa classe rappresenta lo spazio interno o esterno di una costruzione dedicata al culto, eventualmente delimitato da elementi fisici e destinato a una determinata funzione.</rdfs:comment>
+        <rdfs:comment xml:lang="en">This class represents the interior or exterior space of a building used for worship, which may be demarcated by physical features and designated for a specific purpose.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://w3id.org/arco/ontology/worship-construction"/>
+        <rdfs:label xml:lang="it">Spazio di culto</rdfs:label>
+        <rdfs:label xml:lang="en">Worship space</rdfs:label>
+        <owl:versionInfo xml:lang="it">stabile</owl:versionInfo>
+        <owl:versionInfo xml:lang="en">stable</owl:versionInfo>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/WorshipSpaceType -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/worship-construction/WorshipSpaceType">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/arco/ontology/construction-description/ConstructionSpaceType"/>
+        <rdfs:comment xml:lang="it">Questa classe rappresenta il tipo di ambienti di un edificio di culto.</rdfs:comment>
+        <rdfs:comment xml:lang="en">This class represents the typologies of spaces we may find in places of worship.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://w3id.org/arco/ontology/worship-construction"/>
+        <rdfs:label xml:lang="it">Tipi di ambienti di edifici di culto</rdfs:label>
+        <rdfs:label xml:lang="en">Worship space type</rdfs:label>
+        <owl:versionInfo xml:lang="it">stabile</owl:versionInfo>
+        <owl:versionInfo xml:lang="en">stable</owl:versionInfo>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/arco/ontology/worship-construction/WorshipUseFunction -->
+
+    <owl:Class rdf:about="https://w3id.org/arco/ontology/worship-construction/WorshipUseFunction">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/arco/ontology/context-description/UseFunction"/>
+        <rdfs:comment xml:lang="it">Questa classe rappresenta la funzione d&apos;uso specifica degli ambienti di un edificio di culto.</rdfs:comment>
+        <rdfs:comment xml:lang="en">This class represents the specific use function of places of worship.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://w3id.org/arco/ontology/worship-construction"/>
+        <rdfs:label xml:lang="it">Funzione d&apos;uso per edifici di culto</rdfs:label>
+        <rdfs:label xml:lang="en">Use function for worship</rdfs:label>
+        <owl:versionInfo xml:lang="it">stabile</owl:versionInfo>
+        <owl:versionInfo xml:lang="en">stable</owl:versionInfo>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
